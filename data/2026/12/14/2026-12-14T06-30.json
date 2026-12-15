@@ -4,13 +4,13 @@
   "raw": {
     "weather_code": 51,
     "cloud_cover": 100,
-    "precipitation": 0.1,
-    "rain": 0.1,
+    "precipitation": 0.05,
+    "rain": 0.05,
     "snowfall": 0,
     "snow_depth": 0,
-    "wind_speed_10m": 22.3,
-    "wind_gusts_10m": 40.3,
-    "visibility": 19720,
+    "wind_speed_10m": 22.7,
+    "wind_gusts_10m": 41,
+    "visibility": 18580,
     "is_day": 0
   },
   "astronomy": {
