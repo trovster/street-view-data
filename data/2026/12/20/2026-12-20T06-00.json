@@ -8,9 +8,9 @@
     "rain": 0.05,
     "snowfall": 0,
     "snow_depth": 0,
-    "wind_speed_10m": 7.6,
-    "wind_gusts_10m": 14,
-    "visibility": 1480,
+    "wind_speed_10m": 8.3,
+    "wind_gusts_10m": 15.5,
+    "visibility": 920,
     "is_day": 0
   },
   "astronomy": {
@@ -25,6 +25,6 @@
     "rain": "light",
     "snow": "none",
     "wind": "light",
-    "fog": false
+    "fog": true
   }
 }
