@@ -2,15 +2,15 @@
   "time": "2026-12-24T01:00",
   "source": "open-meteo",
   "raw": {
-    "weather_code": 2,
-    "cloud_cover": 71,
+    "weather_code": 3,
+    "cloud_cover": 82,
     "precipitation": 0,
     "rain": 0,
     "snowfall": 0,
     "snow_depth": 0,
-    "wind_speed_10m": 28.1,
-    "wind_gusts_10m": 50.8,
-    "visibility": 16640,
+    "wind_speed_10m": 28.8,
+    "wind_gusts_10m": 52.6,
+    "visibility": 17580,
     "is_day": 0
   },
   "astronomy": {
