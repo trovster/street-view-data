@@ -2,15 +2,15 @@
   "time": "2026-12-26T18:45",
   "source": "open-meteo",
   "raw": {
-    "weather_code": 51,
+    "weather_code": 3,
     "cloud_cover": 100,
-    "precipitation": 0.03,
-    "rain": 0.03,
+    "precipitation": 0,
+    "rain": 0,
     "snowfall": 0,
     "snow_depth": 0,
-    "wind_speed_10m": 22.3,
-    "wind_gusts_10m": 41,
-    "visibility": 31540,
+    "wind_speed_10m": 19.1,
+    "wind_gusts_10m": 34.2,
+    "visibility": 31060,
     "is_day": 0
   },
   "astronomy": {
@@ -22,7 +22,7 @@
     "baseLayer": "default",
     "scene": "night-full",
     "clouds": "many",
-    "rain": "light",
+    "rain": "none",
     "snow": "none",
     "wind": "light",
     "fog": false
