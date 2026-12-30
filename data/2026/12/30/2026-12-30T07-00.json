@@ -1,0 +1,30 @@
+{
+  "time": "2026-12-30T07:00",
+  "source": "open-meteo",
+  "raw": {
+    "weather_code": 1,
+    "cloud_cover": 38,
+    "precipitation": 0,
+    "rain": 0,
+    "snowfall": 0,
+    "snow_depth": 0,
+    "wind_speed_10m": 13,
+    "wind_gusts_10m": 24.1,
+    "visibility": 22740,
+    "is_day": 0
+  },
+  "astronomy": {
+    "sunrise": "2026-12-30T08:17",
+    "sunset": "2026-12-30T15:49",
+    "moonIllumination": 0.6367563009396424
+  },
+  "scene": {
+    "baseLayer": "default",
+    "scene": "night-full",
+    "clouds": "few",
+    "rain": "none",
+    "snow": "none",
+    "wind": "light",
+    "fog": false
+  }
+}
