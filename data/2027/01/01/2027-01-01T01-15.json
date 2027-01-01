@@ -1,0 +1,30 @@
+{
+  "time": "2027-01-01T01:15",
+  "source": "open-meteo",
+  "raw": {
+    "weather_code": 2,
+    "cloud_cover": 79,
+    "precipitation": 0,
+    "rain": 0,
+    "snowfall": 0,
+    "snow_depth": 0,
+    "wind_speed_10m": 18,
+    "wind_gusts_10m": 32.8,
+    "visibility": 30420,
+    "is_day": 0
+  },
+  "astronomy": {
+    "sunrise": "2027-01-01T08:16",
+    "sunset": "2027-01-01T15:51",
+    "moonIllumination": 0.45131795288823595
+  },
+  "scene": {
+    "baseLayer": "default",
+    "scene": "night-half",
+    "clouds": "many",
+    "rain": "none",
+    "snow": "none",
+    "wind": "light",
+    "fog": false
+  }
+}
